@@ -1,0 +1,12 @@
+
+> bkabfs@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 573ms
+
+○ Compiling / ...
+ GET / 200 in 8.4s (next.js: 7.8s, application-code: 560ms)
+ GET / 200 in 131ms (next.js: 8ms, application-code: 123ms)
